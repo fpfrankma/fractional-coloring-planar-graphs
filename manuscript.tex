@@ -1,0 +1,219 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newcommand{\cf}{\chi_f}
+\title{Fractional chromatic lower bounds for planar graphs without four-cycles}
+\author{Frank}
+\date{Preliminary research release, version 0.1.0}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We give an explicit sequence of finite simple planar graphs with no
+four-cycle, each of which becomes outerplanar after deletion of one
+vertex. At depth \(j\) the fractional chromatic number is at least
+\((33\cdot4^j-27\cdot3^j)/(10\cdot4^j-8\cdot3^j)\). The depth-two
+bound is \(285/88>16/5\), and the bounds tend to \(33/10\).
+\end{abstract}
+
+\section{Statement and context}
+
+A fractional coloring assigns nonnegative weights to independent sets
+so that each vertex receives total weight at least one. The fractional
+chromatic number \(\cf(G)\) is the minimum total weight. An equivalent
+description assigns to each vertex a measurable unit subset of a
+palette of measure \(r\), with disjoint subsets at adjacent vertices.
+Indeed one can partition the palette by the set of vertices using
+each color. Conversely one can assign an interval to each independent
+set and trim each vertex's union to measure one.
+
+Kelly, Kolichala, McFarland and Su ask for the supremum of \(\cf(G)\) over
+planar graphs with no four-cycle \cite{kelly}. The absence of a
+four-cycle here is a subgraph condition, so a cycle with a chord also
+counts. Bielak's 16-vertex graph has independence number at most five
+\cite[Theorem 6 and Figure 2]{bielak}. Each color can belong to at most
+five vertices in that graph, giving a lower bound of \(16/5\).
+
+\begin{theorem}\label{thm:main}
+There are finite simple planar graphs \(B_j\), for \(j\ge0\), with no
+four-cycle and a vertex \(x\) such that \(B_j-x\) is outerplanar and
+\[
+  \cf(B_j)\ \ge\
+  \frac{33\cdot4^j-27\cdot3^j}{10\cdot4^j-8\cdot3^j}.
+\]
+In particular the fractional chromatic supremum in the full class is
+at least \(33/10\).
+\end{theorem}
+
+\section{Recursive construction}
+
+Each \(B_j\) has terminals \(x,a\). Begin with two triangles
+\(a_i b_i c_i\) for \(i=1,2\). Add \(c_1c_2\), the two edges \(xa_i\),
+and the two edges \(ab_i\). This defines \(B_0\), a triangular prism
+with two joining edges subdivided.
+
+Given \(B_j\), construct \(D_j\) with terminals \(x,t\). Take a fresh
+triangle \(tzw\), add the edge \(xw\), and add a copy of \(B_j\) with
+terminals \(x,z\). All internal vertices of that copy are fresh.
+
+To form \(B_{j+1}\), start with a triangle \(abc\) and a fresh vertex
+\(x\). For each \(d\in\{b,c\}\) add a path \(v_0v_1v_2v_3v_4\) where
+\(v_0=d\), \(v_4=a\), and the three interior vertices are fresh.
+Retain \(da\). For each of the four path edges attach a triangle
+by adding a fresh tip adjacent to its two endpoints. Join the first
+and third tips on each path directly to \(x\). At each of the second
+and fourth tips \(t\), add a copy of \(D_j\) with terminals \(x,t\).
+The copies share only the named terminals. The terminal of \(B_{j+1}\)
+opposite \(x\) is \(a\). In particular \(B_0\) has eight vertices, and
+the vertex and edge counts satisfy \(n_{j+1}=4n_j+18\) and
+\(m_{j+1}=4m_j+47\).
+
+\begin{lemma}\label{lem:membership}
+Each \(B_j\) has a planar embedding with cofacial terminals at distance
+at least three. It is simple, has no four-cycle, and \(B_j-x\) is
+outerplanar.
+\end{lemma}
+\begin{proof}
+In the prism drawing the subdivided edges share a face. Its two
+new vertices have no common neighbor. Any cycle crossing between
+the triangles uses at least two joining paths and one edge of each
+triangle. At least one joining path is subdivided, giving length at
+least five. Deleting \(x\) leaves the pentagon through \(a,b_1,c_1,c_2,b_2\)
+with the two triangular ears at \(a_1,a_2\).
+
+For \(D_j\), draw the quadrilateral \(xwtz\) with diagonal \(wz\) and
+replace \(xz\) by the cofacial copy of \(B_j\) in a thin disk along the
+edge. The terminals \(x,t\) stay cofacial and are at distance two.
+A mixed cycle through the copy uses a path of length at least three
+in it and a return of length at least two outside it. A cycle avoiding
+its interior lies in a triangle with a pendant edge. After deleting
+\(x\), the copy and the triangle meet only at \(z\), so the deletion is
+outerplanar.
+
+For \(B_{j+1}\), draw the two pentagons on the exterior of the central
+triangle along their respective edges, and add the ears on the exposed
+path edges. This is an outerplane drawing of the core. Any new cycle
+through a pentagon's interior path uses all four fresh edges and
+at least one other edge. Each exposed path edge has no common neighbor
+of its ends before its ear is attached, since the path interiors have
+no chords and earlier ears see only the ends of their own edges.
+Thus attaching the ears creates no four-cycle. Draw \(x\) in the exterior
+disk on the sphere and run noncrossing spokes to all eight tips in
+boundary order. Insert each indirect spoke in a disk along that spoke,
+using the cofacial embedding of \(D_j\). The sector between the
+consecutive tips flanking \(a\) still has both \(x\) and \(a\) on its
+boundary. Deleting \(x\) leaves outerplanar copies attached to the
+outerplane core at single vertices. Each can be placed in its own
+outer-face sector, so the union is outerplanar.
+
+A mixed cycle using spokes must use two distinct spokes through \(x\)
+and a core path between their tips. The tips are nonadjacent. An
+indirect spoke has length at least two, and even with a direct spoke
+the cycle then has length at least five. Two direct tips have disjoint
+core neighborhoods because the first and third edges on each path
+are vertex-disjoint and neither uses the shared endpoint \(a\).
+Their core path has length at least three. A path from \(x\) to \(a\)
+through a direct tip has length at least three since that tip misses
+\(a\). A path through an indirect tip also has length at least three.
+The construction makes no loops, repeated edges or unlisted
+identifications.
+\end{proof}
+
+\section{The fractional lower bound}
+
+For a unit-demand palette of measure \(r\), write \(h(v)\) for the
+overlap of the palettes at \(x,v\). In \(B_0\), the two triangles need
+six units in total. A color common to \(x,a\) occurs at most once
+in those triangles, since only the adjacent \(c_1,c_2\) can use it.
+Other colors occur at most twice. Thus \(h(a)\le u_0=2r-6\).
+
+Suppose \(h(a)\le u_j\) in \(B_j\). In the triangle \(tzw\) of
+\(D_j\), its palettes together cover at least \(4-r\) of \(x\)'s
+palette. Since \(h(w)=0\) and \(h(z)\le u_j\),
+\[
+  h(t)\ge L_j=4-r-u_j.
+\]
+For a direct ear tip, the sum of the two path-end overlaps is at least
+\(4-r\), by the same triangle argument. For an indirect tip this sum
+is at most \(1-L_j\), since the three overlaps in an ear are disjoint
+subsets of \(x\)'s unit palette. Subtract the first and third path-edge
+sums from the second and fourth. The interior terms cancel, giving
+\(h(a)-h(d)\le 2(1-L_j-(4-r))\) for each \(d=b,c\).
+The central triangle gives \(h(a)+h(b)+h(c)\le1\). Therefore
+\[
+  h(a)\le u_{j+1}=\frac{8r-27+4u_j}{3}.
+\]
+Solving the recurrence gives
+\[
+  u_j=27-8r+(10r-33)(4/3)^j.
+\]
+As \(u_j\ge h(a)\ge0\), the asserted lower bound follows by rearranging.
+The denominator is positive for all \(j\ge0\). The ratios tend
+to \(33/10\), which proves Theorem~\ref{thm:main}.
+
+\section{Exact integer lower certificates}
+
+For a set \(I\) of pairwise nonadjacent vertices, let \(e_v\) indicate
+membership in \(I\) and put \(q_v=e_xe_v\). The following recursive
+construction supplies an integer weighting \(W_j\) with
+\[
+  W_j(I)+d_jq_a\le C_j,\qquad
+  d_j=3^j,\quad C_j=10\cdot4^j-8\cdot3^j.
+\]
+At depth zero give weight one to the six triangle vertices and zero
+to the terminals. If both terminals are selected, only the adjacent
+third corners remain available. Otherwise at most two triangle
+vertices can be selected. This proves the inequality with \(d_0=1\)
+and \(C_0=2\).
+
+For the lift write \(d=d_j\). Add the four previous weights on the
+copies inside \(B_{j+1}\), adding contributions at shared vertices.
+Add weight \(d\) to each corner of every direct-tip triangle and each
+triangle \(tzw\) in an indirect spoke, counting multiplicities. Add
+weight \(3d\) at \(x\). To verify the lift, for a direct-tip triangle
+\(T\), its endpoint \(q\)-sum is at least
+\(e_x+\sum_{v\in T}e_v-1\). This uses adjacency of the tip to \(x\)
+and the fact that a triangle contributes at most one selected vertex.
+For an indirect triangle \(S=tzw\), the same reasoning applied to
+\(w\), which is adjacent to \(x\), gives
+\(q_t\ge e_x+\sum_{v\in S}e_v-1-q_z\).
+The endpoint \(q\)-sum at that ear is at most \(e_x-q_t\), hence at
+most \(1-\sum_{v\in S}e_v+q_z\). Subtract along each path as above
+and use \(q_a+q_b+q_c\le e_x\). This yields
+\[
+  3q_a\le 8-3e_x-\sum_T\sum_{v\in T}e_v
+                 -\sum_S\sum_{v\in S}e_v+\sum_{\rm copies}q_z.
+\]
+Multiply by \(d\) and add the four previous inequalities. The
+\(q_z\) terms cancel, giving \(d_{j+1}=3d_j\) and
+\(C_{j+1}=4C_j+8d_j\).
+The total weight satisfies \(M_0=6\) and \(M_{j+1}=4M_j+27d_j\),
+so \(M_j=33\cdot4^j-27\cdot3^j\). Each color belongs to an
+independent set of weight at most \(C_j\), so \(rC_j\ge M_j\).
+At depth two this gives \(285/88\); the recursion gives 218
+vertices and 411 edges.
+
+\section{Verification and limits}
+
+This is preliminary research. AI systems contributed to derivation,
+implementation, written adversarial review and finite checking.
+The independent written audits and certificate checks described with
+the release were model-assisted. We do not claim a completed
+independent human reconstruction. The dated literature searches were
+limited, with at least one relevant citing paper unavailable in full.
+We make no priority or peer-review claim. Theorem~\ref{thm:main} is a
+lower bound and leaves the full supremum open.
+
+\begin{thebibliography}{9}
+\bibitem{bielak} H. Bielak, A note on the Ramsey number and the planar
+Ramsey number for \(C_4\) and complete graphs, \emph{Discussiones
+Mathematicae Graph Theory} 19 (1999), 135--142.
+\href{https://doi.org/10.7151/dmgt.1090}{doi:10.7151/dmgt.1090}.
+\bibitem{kelly} T. Kelly, S. Kolichala, C. McFarland and J. Su,
+The independence ratio of \(4\)-cycle-free planar graphs,
+\href{https://arxiv.org/abs/2305.02414}{arXiv:2305.02414}.
+\end{thebibliography}
+\end{document}

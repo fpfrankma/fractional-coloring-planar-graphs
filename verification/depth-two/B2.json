@@ -1,0 +1,2091 @@
+{
+"j": 2,
+"x": "x",
+"a": "a",
+"vertices": [
+"BD2_BD2_a",
+"BD2_BD2_p1",
+"BD2_BD2_p2",
+"BD2_BD2_p3",
+"BD2_BD2_q1",
+"BD2_BD2_q2",
+"BD2_BD2_q3",
+"BD2_BD2w",
+"BD2_BD4_a",
+"BD2_BD4_p1",
+"BD2_BD4_p2",
+"BD2_BD4_p3",
+"BD2_BD4_q1",
+"BD2_BD4_q2",
+"BD2_BD4_q3",
+"BD2_BD4w",
+"BD2_Bv1",
+"BD2_Bv2",
+"BD2_Bv3",
+"BD2_By1",
+"BD2_By2",
+"BD2_By3",
+"BD2_By4",
+"BD2_CD2_a",
+"BD2_CD2_p1",
+"BD2_CD2_p2",
+"BD2_CD2_p3",
+"BD2_CD2_q1",
+"BD2_CD2_q2",
+"BD2_CD2_q3",
+"BD2_CD2w",
+"BD2_CD4_a",
+"BD2_CD4_p1",
+"BD2_CD4_p2",
+"BD2_CD4_p3",
+"BD2_CD4_q1",
+"BD2_CD4_q2",
+"BD2_CD4_q3",
+"BD2_CD4w",
+"BD2_Cv1",
+"BD2_Cv2",
+"BD2_Cv3",
+"BD2_Cy1",
+"BD2_Cy2",
+"BD2_Cy3",
+"BD2_Cy4",
+"BD2_a",
+"BD2_b",
+"BD2_c",
+"BD2w",
+"BD4_BD2_a",
+"BD4_BD2_p1",
+"BD4_BD2_p2",
+"BD4_BD2_p3",
+"BD4_BD2_q1",
+"BD4_BD2_q2",
+"BD4_BD2_q3",
+"BD4_BD2w",
+"BD4_BD4_a",
+"BD4_BD4_p1",
+"BD4_BD4_p2",
+"BD4_BD4_p3",
+"BD4_BD4_q1",
+"BD4_BD4_q2",
+"BD4_BD4_q3",
+"BD4_BD4w",
+"BD4_Bv1",
+"BD4_Bv2",
+"BD4_Bv3",
+"BD4_By1",
+"BD4_By2",
+"BD4_By3",
+"BD4_By4",
+"BD4_CD2_a",
+"BD4_CD2_p1",
+"BD4_CD2_p2",
+"BD4_CD2_p3",
+"BD4_CD2_q1",
+"BD4_CD2_q2",
+"BD4_CD2_q3",
+"BD4_CD2w",
+"BD4_CD4_a",
+"BD4_CD4_p1",
+"BD4_CD4_p2",
+"BD4_CD4_p3",
+"BD4_CD4_q1",
+"BD4_CD4_q2",
+"BD4_CD4_q3",
+"BD4_CD4w",
+"BD4_Cv1",
+"BD4_Cv2",
+"BD4_Cv3",
+"BD4_Cy1",
+"BD4_Cy2",
+"BD4_Cy3",
+"BD4_Cy4",
+"BD4_a",
+"BD4_b",
+"BD4_c",
+"BD4w",
+"Bv1",
+"Bv2",
+"Bv3",
+"By1",
+"By2",
+"By3",
+"By4",
+"CD2_BD2_a",
+"CD2_BD2_p1",
+"CD2_BD2_p2",
+"CD2_BD2_p3",
+"CD2_BD2_q1",
+"CD2_BD2_q2",
+"CD2_BD2_q3",
+"CD2_BD2w",
+"CD2_BD4_a",
+"CD2_BD4_p1",
+"CD2_BD4_p2",
+"CD2_BD4_p3",
+"CD2_BD4_q1",
+"CD2_BD4_q2",
+"CD2_BD4_q3",
+"CD2_BD4w",
+"CD2_Bv1",
+"CD2_Bv2",
+"CD2_Bv3",
+"CD2_By1",
+"CD2_By2",
+"CD2_By3",
+"CD2_By4",
+"CD2_CD2_a",
+"CD2_CD2_p1",
+"CD2_CD2_p2",
+"CD2_CD2_p3",
+"CD2_CD2_q1",
+"CD2_CD2_q2",
+"CD2_CD2_q3",
+"CD2_CD2w",
+"CD2_CD4_a",
+"CD2_CD4_p1",
+"CD2_CD4_p2",
+"CD2_CD4_p3",
+"CD2_CD4_q1",
+"CD2_CD4_q2",
+"CD2_CD4_q3",
+"CD2_CD4w",
+"CD2_Cv1",
+"CD2_Cv2",
+"CD2_Cv3",
+"CD2_Cy1",
+"CD2_Cy2",
+"CD2_Cy3",
+"CD2_Cy4",
+"CD2_a",
+"CD2_b",
+"CD2_c",
+"CD2w",
+"CD4_BD2_a",
+"CD4_BD2_p1",
+"CD4_BD2_p2",
+"CD4_BD2_p3",
+"CD4_BD2_q1",
+"CD4_BD2_q2",
+"CD4_BD2_q3",
+"CD4_BD2w",
+"CD4_BD4_a",
+"CD4_BD4_p1",
+"CD4_BD4_p2",
+"CD4_BD4_p3",
+"CD4_BD4_q1",
+"CD4_BD4_q2",
+"CD4_BD4_q3",
+"CD4_BD4w",
+"CD4_Bv1",
+"CD4_Bv2",
+"CD4_Bv3",
+"CD4_By1",
+"CD4_By2",
+"CD4_By3",
+"CD4_By4",
+"CD4_CD2_a",
+"CD4_CD2_p1",
+"CD4_CD2_p2",
+"CD4_CD2_p3",
+"CD4_CD2_q1",
+"CD4_CD2_q2",
+"CD4_CD2_q3",
+"CD4_CD2w",
+"CD4_CD4_a",
+"CD4_CD4_p1",
+"CD4_CD4_p2",
+"CD4_CD4_p3",
+"CD4_CD4_q1",
+"CD4_CD4_q2",
+"CD4_CD4_q3",
+"CD4_CD4w",
+"CD4_Cv1",
+"CD4_Cv2",
+"CD4_Cv3",
+"CD4_Cy1",
+"CD4_Cy2",
+"CD4_Cy3",
+"CD4_Cy4",
+"CD4_a",
+"CD4_b",
+"CD4_c",
+"CD4w",
+"Cv1",
+"Cv2",
+"Cv3",
+"Cy1",
+"Cy2",
+"Cy3",
+"Cy4",
+"a",
+"b",
+"c",
+"x"
+],
+"edges": [
+[
+"BD2_BD2_a",
+"BD2_BD2_p2"
+],
+[
+"BD2_BD2_a",
+"BD2_BD2_q2"
+],
+[
+"BD2_BD2_a",
+"BD2_BD2w"
+],
+[
+"BD2_BD2_a",
+"BD2_By2"
+],
+[
+"BD2_BD2_p1",
+"BD2_BD2_p2"
+],
+[
+"BD2_BD2_p1",
+"BD2_BD2_p3"
+],
+[
+"BD2_BD2_p1",
+"x"
+],
+[
+"BD2_BD2_p2",
+"BD2_BD2_p3"
+],
+[
+"BD2_BD2_p3",
+"BD2_BD2_q3"
+],
+[
+"BD2_BD2_q1",
+"BD2_BD2_q2"
+],
+[
+"BD2_BD2_q1",
+"BD2_BD2_q3"
+],
+[
+"BD2_BD2_q1",
+"x"
+],
+[
+"BD2_BD2_q2",
+"BD2_BD2_q3"
+],
+[
+"BD2_BD2w",
+"BD2_By2"
+],
+[
+"BD2_BD2w",
+"x"
+],
+[
+"BD2_BD4_a",
+"BD2_BD4_p2"
+],
+[
+"BD2_BD4_a",
+"BD2_BD4_q2"
+],
+[
+"BD2_BD4_a",
+"BD2_BD4w"
+],
+[
+"BD2_BD4_a",
+"BD2_By4"
+],
+[
+"BD2_BD4_p1",
+"BD2_BD4_p2"
+],
+[
+"BD2_BD4_p1",
+"BD2_BD4_p3"
+],
+[
+"BD2_BD4_p1",
+"x"
+],
+[
+"BD2_BD4_p2",
+"BD2_BD4_p3"
+],
+[
+"BD2_BD4_p3",
+"BD2_BD4_q3"
+],
+[
+"BD2_BD4_q1",
+"BD2_BD4_q2"
+],
+[
+"BD2_BD4_q1",
+"BD2_BD4_q3"
+],
+[
+"BD2_BD4_q1",
+"x"
+],
+[
+"BD2_BD4_q2",
+"BD2_BD4_q3"
+],
+[
+"BD2_BD4w",
+"BD2_By4"
+],
+[
+"BD2_BD4w",
+"x"
+],
+[
+"BD2_Bv1",
+"BD2_Bv2"
+],
+[
+"BD2_Bv1",
+"BD2_By1"
+],
+[
+"BD2_Bv1",
+"BD2_By2"
+],
+[
+"BD2_Bv1",
+"BD2_b"
+],
+[
+"BD2_Bv2",
+"BD2_Bv3"
+],
+[
+"BD2_Bv2",
+"BD2_By2"
+],
+[
+"BD2_Bv2",
+"BD2_By3"
+],
+[
+"BD2_Bv3",
+"BD2_By3"
+],
+[
+"BD2_Bv3",
+"BD2_By4"
+],
+[
+"BD2_Bv3",
+"BD2_a"
+],
+[
+"BD2_By1",
+"BD2_b"
+],
+[
+"BD2_By1",
+"x"
+],
+[
+"BD2_By3",
+"x"
+],
+[
+"BD2_By4",
+"BD2_a"
+],
+[
+"BD2_CD2_a",
+"BD2_CD2_p2"
+],
+[
+"BD2_CD2_a",
+"BD2_CD2_q2"
+],
+[
+"BD2_CD2_a",
+"BD2_CD2w"
+],
+[
+"BD2_CD2_a",
+"BD2_Cy2"
+],
+[
+"BD2_CD2_p1",
+"BD2_CD2_p2"
+],
+[
+"BD2_CD2_p1",
+"BD2_CD2_p3"
+],
+[
+"BD2_CD2_p1",
+"x"
+],
+[
+"BD2_CD2_p2",
+"BD2_CD2_p3"
+],
+[
+"BD2_CD2_p3",
+"BD2_CD2_q3"
+],
+[
+"BD2_CD2_q1",
+"BD2_CD2_q2"
+],
+[
+"BD2_CD2_q1",
+"BD2_CD2_q3"
+],
+[
+"BD2_CD2_q1",
+"x"
+],
+[
+"BD2_CD2_q2",
+"BD2_CD2_q3"
+],
+[
+"BD2_CD2w",
+"BD2_Cy2"
+],
+[
+"BD2_CD2w",
+"x"
+],
+[
+"BD2_CD4_a",
+"BD2_CD4_p2"
+],
+[
+"BD2_CD4_a",
+"BD2_CD4_q2"
+],
+[
+"BD2_CD4_a",
+"BD2_CD4w"
+],
+[
+"BD2_CD4_a",
+"BD2_Cy4"
+],
+[
+"BD2_CD4_p1",
+"BD2_CD4_p2"
+],
+[
+"BD2_CD4_p1",
+"BD2_CD4_p3"
+],
+[
+"BD2_CD4_p1",
+"x"
+],
+[
+"BD2_CD4_p2",
+"BD2_CD4_p3"
+],
+[
+"BD2_CD4_p3",
+"BD2_CD4_q3"
+],
+[
+"BD2_CD4_q1",
+"BD2_CD4_q2"
+],
+[
+"BD2_CD4_q1",
+"BD2_CD4_q3"
+],
+[
+"BD2_CD4_q1",
+"x"
+],
+[
+"BD2_CD4_q2",
+"BD2_CD4_q3"
+],
+[
+"BD2_CD4w",
+"BD2_Cy4"
+],
+[
+"BD2_CD4w",
+"x"
+],
+[
+"BD2_Cv1",
+"BD2_Cv2"
+],
+[
+"BD2_Cv1",
+"BD2_Cy1"
+],
+[
+"BD2_Cv1",
+"BD2_Cy2"
+],
+[
+"BD2_Cv1",
+"BD2_c"
+],
+[
+"BD2_Cv2",
+"BD2_Cv3"
+],
+[
+"BD2_Cv2",
+"BD2_Cy2"
+],
+[
+"BD2_Cv2",
+"BD2_Cy3"
+],
+[
+"BD2_Cv3",
+"BD2_Cy3"
+],
+[
+"BD2_Cv3",
+"BD2_Cy4"
+],
+[
+"BD2_Cv3",
+"BD2_a"
+],
+[
+"BD2_Cy1",
+"BD2_c"
+],
+[
+"BD2_Cy1",
+"x"
+],
+[
+"BD2_Cy3",
+"x"
+],
+[
+"BD2_Cy4",
+"BD2_a"
+],
+[
+"BD2_a",
+"BD2_b"
+],
+[
+"BD2_a",
+"BD2_c"
+],
+[
+"BD2_a",
+"BD2w"
+],
+[
+"BD2_a",
+"By2"
+],
+[
+"BD2_b",
+"BD2_c"
+],
+[
+"BD2w",
+"By2"
+],
+[
+"BD2w",
+"x"
+],
+[
+"BD4_BD2_a",
+"BD4_BD2_p2"
+],
+[
+"BD4_BD2_a",
+"BD4_BD2_q2"
+],
+[
+"BD4_BD2_a",
+"BD4_BD2w"
+],
+[
+"BD4_BD2_a",
+"BD4_By2"
+],
+[
+"BD4_BD2_p1",
+"BD4_BD2_p2"
+],
+[
+"BD4_BD2_p1",
+"BD4_BD2_p3"
+],
+[
+"BD4_BD2_p1",
+"x"
+],
+[
+"BD4_BD2_p2",
+"BD4_BD2_p3"
+],
+[
+"BD4_BD2_p3",
+"BD4_BD2_q3"
+],
+[
+"BD4_BD2_q1",
+"BD4_BD2_q2"
+],
+[
+"BD4_BD2_q1",
+"BD4_BD2_q3"
+],
+[
+"BD4_BD2_q1",
+"x"
+],
+[
+"BD4_BD2_q2",
+"BD4_BD2_q3"
+],
+[
+"BD4_BD2w",
+"BD4_By2"
+],
+[
+"BD4_BD2w",
+"x"
+],
+[
+"BD4_BD4_a",
+"BD4_BD4_p2"
+],
+[
+"BD4_BD4_a",
+"BD4_BD4_q2"
+],
+[
+"BD4_BD4_a",
+"BD4_BD4w"
+],
+[
+"BD4_BD4_a",
+"BD4_By4"
+],
+[
+"BD4_BD4_p1",
+"BD4_BD4_p2"
+],
+[
+"BD4_BD4_p1",
+"BD4_BD4_p3"
+],
+[
+"BD4_BD4_p1",
+"x"
+],
+[
+"BD4_BD4_p2",
+"BD4_BD4_p3"
+],
+[
+"BD4_BD4_p3",
+"BD4_BD4_q3"
+],
+[
+"BD4_BD4_q1",
+"BD4_BD4_q2"
+],
+[
+"BD4_BD4_q1",
+"BD4_BD4_q3"
+],
+[
+"BD4_BD4_q1",
+"x"
+],
+[
+"BD4_BD4_q2",
+"BD4_BD4_q3"
+],
+[
+"BD4_BD4w",
+"BD4_By4"
+],
+[
+"BD4_BD4w",
+"x"
+],
+[
+"BD4_Bv1",
+"BD4_Bv2"
+],
+[
+"BD4_Bv1",
+"BD4_By1"
+],
+[
+"BD4_Bv1",
+"BD4_By2"
+],
+[
+"BD4_Bv1",
+"BD4_b"
+],
+[
+"BD4_Bv2",
+"BD4_Bv3"
+],
+[
+"BD4_Bv2",
+"BD4_By2"
+],
+[
+"BD4_Bv2",
+"BD4_By3"
+],
+[
+"BD4_Bv3",
+"BD4_By3"
+],
+[
+"BD4_Bv3",
+"BD4_By4"
+],
+[
+"BD4_Bv3",
+"BD4_a"
+],
+[
+"BD4_By1",
+"BD4_b"
+],
+[
+"BD4_By1",
+"x"
+],
+[
+"BD4_By3",
+"x"
+],
+[
+"BD4_By4",
+"BD4_a"
+],
+[
+"BD4_CD2_a",
+"BD4_CD2_p2"
+],
+[
+"BD4_CD2_a",
+"BD4_CD2_q2"
+],
+[
+"BD4_CD2_a",
+"BD4_CD2w"
+],
+[
+"BD4_CD2_a",
+"BD4_Cy2"
+],
+[
+"BD4_CD2_p1",
+"BD4_CD2_p2"
+],
+[
+"BD4_CD2_p1",
+"BD4_CD2_p3"
+],
+[
+"BD4_CD2_p1",
+"x"
+],
+[
+"BD4_CD2_p2",
+"BD4_CD2_p3"
+],
+[
+"BD4_CD2_p3",
+"BD4_CD2_q3"
+],
+[
+"BD4_CD2_q1",
+"BD4_CD2_q2"
+],
+[
+"BD4_CD2_q1",
+"BD4_CD2_q3"
+],
+[
+"BD4_CD2_q1",
+"x"
+],
+[
+"BD4_CD2_q2",
+"BD4_CD2_q3"
+],
+[
+"BD4_CD2w",
+"BD4_Cy2"
+],
+[
+"BD4_CD2w",
+"x"
+],
+[
+"BD4_CD4_a",
+"BD4_CD4_p2"
+],
+[
+"BD4_CD4_a",
+"BD4_CD4_q2"
+],
+[
+"BD4_CD4_a",
+"BD4_CD4w"
+],
+[
+"BD4_CD4_a",
+"BD4_Cy4"
+],
+[
+"BD4_CD4_p1",
+"BD4_CD4_p2"
+],
+[
+"BD4_CD4_p1",
+"BD4_CD4_p3"
+],
+[
+"BD4_CD4_p1",
+"x"
+],
+[
+"BD4_CD4_p2",
+"BD4_CD4_p3"
+],
+[
+"BD4_CD4_p3",
+"BD4_CD4_q3"
+],
+[
+"BD4_CD4_q1",
+"BD4_CD4_q2"
+],
+[
+"BD4_CD4_q1",
+"BD4_CD4_q3"
+],
+[
+"BD4_CD4_q1",
+"x"
+],
+[
+"BD4_CD4_q2",
+"BD4_CD4_q3"
+],
+[
+"BD4_CD4w",
+"BD4_Cy4"
+],
+[
+"BD4_CD4w",
+"x"
+],
+[
+"BD4_Cv1",
+"BD4_Cv2"
+],
+[
+"BD4_Cv1",
+"BD4_Cy1"
+],
+[
+"BD4_Cv1",
+"BD4_Cy2"
+],
+[
+"BD4_Cv1",
+"BD4_c"
+],
+[
+"BD4_Cv2",
+"BD4_Cv3"
+],
+[
+"BD4_Cv2",
+"BD4_Cy2"
+],
+[
+"BD4_Cv2",
+"BD4_Cy3"
+],
+[
+"BD4_Cv3",
+"BD4_Cy3"
+],
+[
+"BD4_Cv3",
+"BD4_Cy4"
+],
+[
+"BD4_Cv3",
+"BD4_a"
+],
+[
+"BD4_Cy1",
+"BD4_c"
+],
+[
+"BD4_Cy1",
+"x"
+],
+[
+"BD4_Cy3",
+"x"
+],
+[
+"BD4_Cy4",
+"BD4_a"
+],
+[
+"BD4_a",
+"BD4_b"
+],
+[
+"BD4_a",
+"BD4_c"
+],
+[
+"BD4_a",
+"BD4w"
+],
+[
+"BD4_a",
+"By4"
+],
+[
+"BD4_b",
+"BD4_c"
+],
+[
+"BD4w",
+"By4"
+],
+[
+"BD4w",
+"x"
+],
+[
+"Bv1",
+"Bv2"
+],
+[
+"Bv1",
+"By1"
+],
+[
+"Bv1",
+"By2"
+],
+[
+"Bv1",
+"b"
+],
+[
+"Bv2",
+"Bv3"
+],
+[
+"Bv2",
+"By2"
+],
+[
+"Bv2",
+"By3"
+],
+[
+"Bv3",
+"By3"
+],
+[
+"Bv3",
+"By4"
+],
+[
+"Bv3",
+"a"
+],
+[
+"By1",
+"b"
+],
+[
+"By1",
+"x"
+],
+[
+"By3",
+"x"
+],
+[
+"By4",
+"a"
+],
+[
+"CD2_BD2_a",
+"CD2_BD2_p2"
+],
+[
+"CD2_BD2_a",
+"CD2_BD2_q2"
+],
+[
+"CD2_BD2_a",
+"CD2_BD2w"
+],
+[
+"CD2_BD2_a",
+"CD2_By2"
+],
+[
+"CD2_BD2_p1",
+"CD2_BD2_p2"
+],
+[
+"CD2_BD2_p1",
+"CD2_BD2_p3"
+],
+[
+"CD2_BD2_p1",
+"x"
+],
+[
+"CD2_BD2_p2",
+"CD2_BD2_p3"
+],
+[
+"CD2_BD2_p3",
+"CD2_BD2_q3"
+],
+[
+"CD2_BD2_q1",
+"CD2_BD2_q2"
+],
+[
+"CD2_BD2_q1",
+"CD2_BD2_q3"
+],
+[
+"CD2_BD2_q1",
+"x"
+],
+[
+"CD2_BD2_q2",
+"CD2_BD2_q3"
+],
+[
+"CD2_BD2w",
+"CD2_By2"
+],
+[
+"CD2_BD2w",
+"x"
+],
+[
+"CD2_BD4_a",
+"CD2_BD4_p2"
+],
+[
+"CD2_BD4_a",
+"CD2_BD4_q2"
+],
+[
+"CD2_BD4_a",
+"CD2_BD4w"
+],
+[
+"CD2_BD4_a",
+"CD2_By4"
+],
+[
+"CD2_BD4_p1",
+"CD2_BD4_p2"
+],
+[
+"CD2_BD4_p1",
+"CD2_BD4_p3"
+],
+[
+"CD2_BD4_p1",
+"x"
+],
+[
+"CD2_BD4_p2",
+"CD2_BD4_p3"
+],
+[
+"CD2_BD4_p3",
+"CD2_BD4_q3"
+],
+[
+"CD2_BD4_q1",
+"CD2_BD4_q2"
+],
+[
+"CD2_BD4_q1",
+"CD2_BD4_q3"
+],
+[
+"CD2_BD4_q1",
+"x"
+],
+[
+"CD2_BD4_q2",
+"CD2_BD4_q3"
+],
+[
+"CD2_BD4w",
+"CD2_By4"
+],
+[
+"CD2_BD4w",
+"x"
+],
+[
+"CD2_Bv1",
+"CD2_Bv2"
+],
+[
+"CD2_Bv1",
+"CD2_By1"
+],
+[
+"CD2_Bv1",
+"CD2_By2"
+],
+[
+"CD2_Bv1",
+"CD2_b"
+],
+[
+"CD2_Bv2",
+"CD2_Bv3"
+],
+[
+"CD2_Bv2",
+"CD2_By2"
+],
+[
+"CD2_Bv2",
+"CD2_By3"
+],
+[
+"CD2_Bv3",
+"CD2_By3"
+],
+[
+"CD2_Bv3",
+"CD2_By4"
+],
+[
+"CD2_Bv3",
+"CD2_a"
+],
+[
+"CD2_By1",
+"CD2_b"
+],
+[
+"CD2_By1",
+"x"
+],
+[
+"CD2_By3",
+"x"
+],
+[
+"CD2_By4",
+"CD2_a"
+],
+[
+"CD2_CD2_a",
+"CD2_CD2_p2"
+],
+[
+"CD2_CD2_a",
+"CD2_CD2_q2"
+],
+[
+"CD2_CD2_a",
+"CD2_CD2w"
+],
+[
+"CD2_CD2_a",
+"CD2_Cy2"
+],
+[
+"CD2_CD2_p1",
+"CD2_CD2_p2"
+],
+[
+"CD2_CD2_p1",
+"CD2_CD2_p3"
+],
+[
+"CD2_CD2_p1",
+"x"
+],
+[
+"CD2_CD2_p2",
+"CD2_CD2_p3"
+],
+[
+"CD2_CD2_p3",
+"CD2_CD2_q3"
+],
+[
+"CD2_CD2_q1",
+"CD2_CD2_q2"
+],
+[
+"CD2_CD2_q1",
+"CD2_CD2_q3"
+],
+[
+"CD2_CD2_q1",
+"x"
+],
+[
+"CD2_CD2_q2",
+"CD2_CD2_q3"
+],
+[
+"CD2_CD2w",
+"CD2_Cy2"
+],
+[
+"CD2_CD2w",
+"x"
+],
+[
+"CD2_CD4_a",
+"CD2_CD4_p2"
+],
+[
+"CD2_CD4_a",
+"CD2_CD4_q2"
+],
+[
+"CD2_CD4_a",
+"CD2_CD4w"
+],
+[
+"CD2_CD4_a",
+"CD2_Cy4"
+],
+[
+"CD2_CD4_p1",
+"CD2_CD4_p2"
+],
+[
+"CD2_CD4_p1",
+"CD2_CD4_p3"
+],
+[
+"CD2_CD4_p1",
+"x"
+],
+[
+"CD2_CD4_p2",
+"CD2_CD4_p3"
+],
+[
+"CD2_CD4_p3",
+"CD2_CD4_q3"
+],
+[
+"CD2_CD4_q1",
+"CD2_CD4_q2"
+],
+[
+"CD2_CD4_q1",
+"CD2_CD4_q3"
+],
+[
+"CD2_CD4_q1",
+"x"
+],
+[
+"CD2_CD4_q2",
+"CD2_CD4_q3"
+],
+[
+"CD2_CD4w",
+"CD2_Cy4"
+],
+[
+"CD2_CD4w",
+"x"
+],
+[
+"CD2_Cv1",
+"CD2_Cv2"
+],
+[
+"CD2_Cv1",
+"CD2_Cy1"
+],
+[
+"CD2_Cv1",
+"CD2_Cy2"
+],
+[
+"CD2_Cv1",
+"CD2_c"
+],
+[
+"CD2_Cv2",
+"CD2_Cv3"
+],
+[
+"CD2_Cv2",
+"CD2_Cy2"
+],
+[
+"CD2_Cv2",
+"CD2_Cy3"
+],
+[
+"CD2_Cv3",
+"CD2_Cy3"
+],
+[
+"CD2_Cv3",
+"CD2_Cy4"
+],
+[
+"CD2_Cv3",
+"CD2_a"
+],
+[
+"CD2_Cy1",
+"CD2_c"
+],
+[
+"CD2_Cy1",
+"x"
+],
+[
+"CD2_Cy3",
+"x"
+],
+[
+"CD2_Cy4",
+"CD2_a"
+],
+[
+"CD2_a",
+"CD2_b"
+],
+[
+"CD2_a",
+"CD2_c"
+],
+[
+"CD2_a",
+"CD2w"
+],
+[
+"CD2_a",
+"Cy2"
+],
+[
+"CD2_b",
+"CD2_c"
+],
+[
+"CD2w",
+"Cy2"
+],
+[
+"CD2w",
+"x"
+],
+[
+"CD4_BD2_a",
+"CD4_BD2_p2"
+],
+[
+"CD4_BD2_a",
+"CD4_BD2_q2"
+],
+[
+"CD4_BD2_a",
+"CD4_BD2w"
+],
+[
+"CD4_BD2_a",
+"CD4_By2"
+],
+[
+"CD4_BD2_p1",
+"CD4_BD2_p2"
+],
+[
+"CD4_BD2_p1",
+"CD4_BD2_p3"
+],
+[
+"CD4_BD2_p1",
+"x"
+],
+[
+"CD4_BD2_p2",
+"CD4_BD2_p3"
+],
+[
+"CD4_BD2_p3",
+"CD4_BD2_q3"
+],
+[
+"CD4_BD2_q1",
+"CD4_BD2_q2"
+],
+[
+"CD4_BD2_q1",
+"CD4_BD2_q3"
+],
+[
+"CD4_BD2_q1",
+"x"
+],
+[
+"CD4_BD2_q2",
+"CD4_BD2_q3"
+],
+[
+"CD4_BD2w",
+"CD4_By2"
+],
+[
+"CD4_BD2w",
+"x"
+],
+[
+"CD4_BD4_a",
+"CD4_BD4_p2"
+],
+[
+"CD4_BD4_a",
+"CD4_BD4_q2"
+],
+[
+"CD4_BD4_a",
+"CD4_BD4w"
+],
+[
+"CD4_BD4_a",
+"CD4_By4"
+],
+[
+"CD4_BD4_p1",
+"CD4_BD4_p2"
+],
+[
+"CD4_BD4_p1",
+"CD4_BD4_p3"
+],
+[
+"CD4_BD4_p1",
+"x"
+],
+[
+"CD4_BD4_p2",
+"CD4_BD4_p3"
+],
+[
+"CD4_BD4_p3",
+"CD4_BD4_q3"
+],
+[
+"CD4_BD4_q1",
+"CD4_BD4_q2"
+],
+[
+"CD4_BD4_q1",
+"CD4_BD4_q3"
+],
+[
+"CD4_BD4_q1",
+"x"
+],
+[
+"CD4_BD4_q2",
+"CD4_BD4_q3"
+],
+[
+"CD4_BD4w",
+"CD4_By4"
+],
+[
+"CD4_BD4w",
+"x"
+],
+[
+"CD4_Bv1",
+"CD4_Bv2"
+],
+[
+"CD4_Bv1",
+"CD4_By1"
+],
+[
+"CD4_Bv1",
+"CD4_By2"
+],
+[
+"CD4_Bv1",
+"CD4_b"
+],
+[
+"CD4_Bv2",
+"CD4_Bv3"
+],
+[
+"CD4_Bv2",
+"CD4_By2"
+],
+[
+"CD4_Bv2",
+"CD4_By3"
+],
+[
+"CD4_Bv3",
+"CD4_By3"
+],
+[
+"CD4_Bv3",
+"CD4_By4"
+],
+[
+"CD4_Bv3",
+"CD4_a"
+],
+[
+"CD4_By1",
+"CD4_b"
+],
+[
+"CD4_By1",
+"x"
+],
+[
+"CD4_By3",
+"x"
+],
+[
+"CD4_By4",
+"CD4_a"
+],
+[
+"CD4_CD2_a",
+"CD4_CD2_p2"
+],
+[
+"CD4_CD2_a",
+"CD4_CD2_q2"
+],
+[
+"CD4_CD2_a",
+"CD4_CD2w"
+],
+[
+"CD4_CD2_a",
+"CD4_Cy2"
+],
+[
+"CD4_CD2_p1",
+"CD4_CD2_p2"
+],
+[
+"CD4_CD2_p1",
+"CD4_CD2_p3"
+],
+[
+"CD4_CD2_p1",
+"x"
+],
+[
+"CD4_CD2_p2",
+"CD4_CD2_p3"
+],
+[
+"CD4_CD2_p3",
+"CD4_CD2_q3"
+],
+[
+"CD4_CD2_q1",
+"CD4_CD2_q2"
+],
+[
+"CD4_CD2_q1",
+"CD4_CD2_q3"
+],
+[
+"CD4_CD2_q1",
+"x"
+],
+[
+"CD4_CD2_q2",
+"CD4_CD2_q3"
+],
+[
+"CD4_CD2w",
+"CD4_Cy2"
+],
+[
+"CD4_CD2w",
+"x"
+],
+[
+"CD4_CD4_a",
+"CD4_CD4_p2"
+],
+[
+"CD4_CD4_a",
+"CD4_CD4_q2"
+],
+[
+"CD4_CD4_a",
+"CD4_CD4w"
+],
+[
+"CD4_CD4_a",
+"CD4_Cy4"
+],
+[
+"CD4_CD4_p1",
+"CD4_CD4_p2"
+],
+[
+"CD4_CD4_p1",
+"CD4_CD4_p3"
+],
+[
+"CD4_CD4_p1",
+"x"
+],
+[
+"CD4_CD4_p2",
+"CD4_CD4_p3"
+],
+[
+"CD4_CD4_p3",
+"CD4_CD4_q3"
+],
+[
+"CD4_CD4_q1",
+"CD4_CD4_q2"
+],
+[
+"CD4_CD4_q1",
+"CD4_CD4_q3"
+],
+[
+"CD4_CD4_q1",
+"x"
+],
+[
+"CD4_CD4_q2",
+"CD4_CD4_q3"
+],
+[
+"CD4_CD4w",
+"CD4_Cy4"
+],
+[
+"CD4_CD4w",
+"x"
+],
+[
+"CD4_Cv1",
+"CD4_Cv2"
+],
+[
+"CD4_Cv1",
+"CD4_Cy1"
+],
+[
+"CD4_Cv1",
+"CD4_Cy2"
+],
+[
+"CD4_Cv1",
+"CD4_c"
+],
+[
+"CD4_Cv2",
+"CD4_Cv3"
+],
+[
+"CD4_Cv2",
+"CD4_Cy2"
+],
+[
+"CD4_Cv2",
+"CD4_Cy3"
+],
+[
+"CD4_Cv3",
+"CD4_Cy3"
+],
+[
+"CD4_Cv3",
+"CD4_Cy4"
+],
+[
+"CD4_Cv3",
+"CD4_a"
+],
+[
+"CD4_Cy1",
+"CD4_c"
+],
+[
+"CD4_Cy1",
+"x"
+],
+[
+"CD4_Cy3",
+"x"
+],
+[
+"CD4_Cy4",
+"CD4_a"
+],
+[
+"CD4_a",
+"CD4_b"
+],
+[
+"CD4_a",
+"CD4_c"
+],
+[
+"CD4_a",
+"CD4w"
+],
+[
+"CD4_a",
+"Cy4"
+],
+[
+"CD4_b",
+"CD4_c"
+],
+[
+"CD4w",
+"Cy4"
+],
+[
+"CD4w",
+"x"
+],
+[
+"Cv1",
+"Cv2"
+],
+[
+"Cv1",
+"Cy1"
+],
+[
+"Cv1",
+"Cy2"
+],
+[
+"Cv1",
+"c"
+],
+[
+"Cv2",
+"Cv3"
+],
+[
+"Cv2",
+"Cy2"
+],
+[
+"Cv2",
+"Cy3"
+],
+[
+"Cv3",
+"Cy3"
+],
+[
+"Cv3",
+"Cy4"
+],
+[
+"Cv3",
+"a"
+],
+[
+"Cy1",
+"c"
+],
+[
+"Cy1",
+"x"
+],
+[
+"Cy3",
+"x"
+],
+[
+"Cy4",
+"a"
+],
+[
+"a",
+"b"
+],
+[
+"a",
+"c"
+],
+[
+"b",
+"c"
+]
+],
+"weights": {
+"BD2_BD2_a": 1,
+"BD2_BD2_p1": 1,
+"BD2_BD2_p2": 1,
+"BD2_BD2_p3": 1,
+"BD2_BD2_q1": 1,
+"BD2_BD2_q2": 1,
+"BD2_BD2_q3": 1,
+"BD2_BD2w": 1,
+"BD2_BD4_a": 1,
+"BD2_BD4_p1": 1,
+"BD2_BD4_p2": 1,
+"BD2_BD4_p3": 1,
+"BD2_BD4_q1": 1,
+"BD2_BD4_q2": 1,
+"BD2_BD4_q3": 1,
+"BD2_BD4w": 1,
+"BD2_Bv1": 1,
+"BD2_Bv2": 1,
+"BD2_Bv3": 1,
+"BD2_By1": 1,
+"BD2_By2": 1,
+"BD2_By3": 1,
+"BD2_By4": 1,
+"BD2_CD2_a": 1,
+"BD2_CD2_p1": 1,
+"BD2_CD2_p2": 1,
+"BD2_CD2_p3": 1,
+"BD2_CD2_q1": 1,
+"BD2_CD2_q2": 1,
+"BD2_CD2_q3": 1,
+"BD2_CD2w": 1,
+"BD2_CD4_a": 1,
+"BD2_CD4_p1": 1,
+"BD2_CD4_p2": 1,
+"BD2_CD4_p3": 1,
+"BD2_CD4_q1": 1,
+"BD2_CD4_q2": 1,
+"BD2_CD4_q3": 1,
+"BD2_CD4w": 1,
+"BD2_Cv1": 1,
+"BD2_Cv2": 1,
+"BD2_Cv3": 1,
+"BD2_Cy1": 1,
+"BD2_Cy2": 1,
+"BD2_Cy3": 1,
+"BD2_Cy4": 1,
+"BD2_a": 3,
+"BD2_b": 1,
+"BD2_c": 1,
+"BD2w": 3,
+"BD4_BD2_a": 1,
+"BD4_BD2_p1": 1,
+"BD4_BD2_p2": 1,
+"BD4_BD2_p3": 1,
+"BD4_BD2_q1": 1,
+"BD4_BD2_q2": 1,
+"BD4_BD2_q3": 1,
+"BD4_BD2w": 1,
+"BD4_BD4_a": 1,
+"BD4_BD4_p1": 1,
+"BD4_BD4_p2": 1,
+"BD4_BD4_p3": 1,
+"BD4_BD4_q1": 1,
+"BD4_BD4_q2": 1,
+"BD4_BD4_q3": 1,
+"BD4_BD4w": 1,
+"BD4_Bv1": 1,
+"BD4_Bv2": 1,
+"BD4_Bv3": 1,
+"BD4_By1": 1,
+"BD4_By2": 1,
+"BD4_By3": 1,
+"BD4_By4": 1,
+"BD4_CD2_a": 1,
+"BD4_CD2_p1": 1,
+"BD4_CD2_p2": 1,
+"BD4_CD2_p3": 1,
+"BD4_CD2_q1": 1,
+"BD4_CD2_q2": 1,
+"BD4_CD2_q3": 1,
+"BD4_CD2w": 1,
+"BD4_CD4_a": 1,
+"BD4_CD4_p1": 1,
+"BD4_CD4_p2": 1,
+"BD4_CD4_p3": 1,
+"BD4_CD4_q1": 1,
+"BD4_CD4_q2": 1,
+"BD4_CD4_q3": 1,
+"BD4_CD4w": 1,
+"BD4_Cv1": 1,
+"BD4_Cv2": 1,
+"BD4_Cv3": 1,
+"BD4_Cy1": 1,
+"BD4_Cy2": 1,
+"BD4_Cy3": 1,
+"BD4_Cy4": 1,
+"BD4_a": 3,
+"BD4_b": 1,
+"BD4_c": 1,
+"BD4w": 3,
+"Bv1": 3,
+"Bv2": 3,
+"Bv3": 3,
+"By1": 3,
+"By2": 3,
+"By3": 3,
+"By4": 3,
+"CD2_BD2_a": 1,
+"CD2_BD2_p1": 1,
+"CD2_BD2_p2": 1,
+"CD2_BD2_p3": 1,
+"CD2_BD2_q1": 1,
+"CD2_BD2_q2": 1,
+"CD2_BD2_q3": 1,
+"CD2_BD2w": 1,
+"CD2_BD4_a": 1,
+"CD2_BD4_p1": 1,
+"CD2_BD4_p2": 1,
+"CD2_BD4_p3": 1,
+"CD2_BD4_q1": 1,
+"CD2_BD4_q2": 1,
+"CD2_BD4_q3": 1,
+"CD2_BD4w": 1,
+"CD2_Bv1": 1,
+"CD2_Bv2": 1,
+"CD2_Bv3": 1,
+"CD2_By1": 1,
+"CD2_By2": 1,
+"CD2_By3": 1,
+"CD2_By4": 1,
+"CD2_CD2_a": 1,
+"CD2_CD2_p1": 1,
+"CD2_CD2_p2": 1,
+"CD2_CD2_p3": 1,
+"CD2_CD2_q1": 1,
+"CD2_CD2_q2": 1,
+"CD2_CD2_q3": 1,
+"CD2_CD2w": 1,
+"CD2_CD4_a": 1,
+"CD2_CD4_p1": 1,
+"CD2_CD4_p2": 1,
+"CD2_CD4_p3": 1,
+"CD2_CD4_q1": 1,
+"CD2_CD4_q2": 1,
+"CD2_CD4_q3": 1,
+"CD2_CD4w": 1,
+"CD2_Cv1": 1,
+"CD2_Cv2": 1,
+"CD2_Cv3": 1,
+"CD2_Cy1": 1,
+"CD2_Cy2": 1,
+"CD2_Cy3": 1,
+"CD2_Cy4": 1,
+"CD2_a": 3,
+"CD2_b": 1,
+"CD2_c": 1,
+"CD2w": 3,
+"CD4_BD2_a": 1,
+"CD4_BD2_p1": 1,
+"CD4_BD2_p2": 1,
+"CD4_BD2_p3": 1,
+"CD4_BD2_q1": 1,
+"CD4_BD2_q2": 1,
+"CD4_BD2_q3": 1,
+"CD4_BD2w": 1,
+"CD4_BD4_a": 1,
+"CD4_BD4_p1": 1,
+"CD4_BD4_p2": 1,
+"CD4_BD4_p3": 1,
+"CD4_BD4_q1": 1,
+"CD4_BD4_q2": 1,
+"CD4_BD4_q3": 1,
+"CD4_BD4w": 1,
+"CD4_Bv1": 1,
+"CD4_Bv2": 1,
+"CD4_Bv3": 1,
+"CD4_By1": 1,
+"CD4_By2": 1,
+"CD4_By3": 1,
+"CD4_By4": 1,
+"CD4_CD2_a": 1,
+"CD4_CD2_p1": 1,
+"CD4_CD2_p2": 1,
+"CD4_CD2_p3": 1,
+"CD4_CD2_q1": 1,
+"CD4_CD2_q2": 1,
+"CD4_CD2_q3": 1,
+"CD4_CD2w": 1,
+"CD4_CD4_a": 1,
+"CD4_CD4_p1": 1,
+"CD4_CD4_p2": 1,
+"CD4_CD4_p3": 1,
+"CD4_CD4_q1": 1,
+"CD4_CD4_q2": 1,
+"CD4_CD4_q3": 1,
+"CD4_CD4w": 1,
+"CD4_Cv1": 1,
+"CD4_Cv2": 1,
+"CD4_Cv3": 1,
+"CD4_Cy1": 1,
+"CD4_Cy2": 1,
+"CD4_Cy3": 1,
+"CD4_Cy4": 1,
+"CD4_a": 3,
+"CD4_b": 1,
+"CD4_c": 1,
+"CD4w": 3,
+"Cv1": 3,
+"Cv2": 3,
+"Cv3": 3,
+"Cy1": 3,
+"Cy2": 3,
+"Cy3": 3,
+"Cy4": 3,
+"a": 0,
+"b": 3,
+"c": 3,
+"x": 21
+}
+}

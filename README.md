@@ -1,0 +1,34 @@
+﻿# Fractional chromatic lower bounds for planar graphs without four-cycles
+
+Preliminary research · version 0.1.0 · Frank
+
+The manuscript constructs finite simple planar graphs without a four-cycle as a subgraph, including cycles with chords. Deleting one distinguished vertex leaves an outerplanar graph. The proved lower bounds tend to 33/10. The full supremum remains open.
+
+Read the [manuscript PDF](manuscript.pdf) or [LaTeX source](manuscript.tex). To build from the repository root, run `tectonic manuscript.tex` or run `pdflatex manuscript.tex` twice. The staged PDF was built with Tectonic 0.17.0.
+
+## Depth-two example
+
+The depth-two graph has 218 vertices and 411 edges. Its integer weights total 285, and its maximum independent weight is 88. A rational palette of total measure 285/88 gives the matching upper certificate for this graph. Together these certify the finite value 285/88, above the 16/5 lower bound supplied by Bielak's 1999 example. The arbitrary-depth theorem in the manuscript concerns the lower bound.
+
+The data and checkers are in [verification/depth-two](verification/depth-two). From the repository root, set the working directory and run the following commands using CPython 3.14 on Windows. The scripts use the Python standard library and a Windows Job Object to set idle priority, affinity to CPU 0, a 512 MiB memory cap and a 40-second user CPU cap per process. Run with assertions enabled.
+
+```text
+cd verification/depth-two
+python check_graph.py B2.json
+python mwis_flat.py B2.json
+python check_attaining.py
+python check_palette.py B2.json col_B2.json
+```
+
+- `B2.json` holds the graph, terminals and integer vertex weighting. The structural checker should print `ALL STRUCTURAL CHECKS PASS`, including planarity, the outerplanar deletion and two tests for four-cycles.
+- The flat weight checker should print total weight 285 and maximum independent weight 88. It computes the cap by exact bucket elimination.
+- `attaining_B2.json` holds a 72-vertex independent set. Its checker should print subset and independence checks as `True` and weight 88.
+- `col_B2.json` holds exact rational interval unions. The palette checker should report 105 weighted independent classes, unit measure per vertex, and `PALETTE VALID` with total measure 285/88. Inspect the printed verdicts when replaying.
+
+## Review and attribution
+
+AI systems contributed to derivation, implementation, written adversarial review, and finite verification. The arbitrary-depth lower bound and membership proof received independent model-assisted review, and a separate review checked the release TeX. The depth-two graph was independently reconstructed from the written construction. Its membership, maximum weight and palette were checked in that model-assisted handback, including agreement between a compositional calculation and a flat solver for the cap. Frank directed the work and approved the authorship and licensing decisions. The project records a three-page visual check of the compiled manuscript. The mathematical verification record contains model-assisted checks and no completed independent human reconstruction.
+
+Kelly, Kolichala, McFarland and Su pose the supremum question immediately before Conjecture 1.3 in [arXiv:2305.02414v2](https://arxiv.org/html/2305.02414v2). Literature checks dated November 26 and 27 had incomplete citation-index coverage and could not access Lyu and Hu's full paper. Priority remains unresolved.
+
+See [CITATION.cff](CITATION.cff) for citation metadata and [LICENSES.md](LICENSES.md) for reuse terms.

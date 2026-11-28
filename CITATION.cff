@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this preliminary research release, cite its exact version."
+title: "Fractional chromatic lower bounds for planar graphs without four-cycles"
+type: software
+version: "0.1.0"
+authors:
+  - given-names: "Frank"
+keywords:
+  - fractional coloring
+  - planar graphs
+  - four-cycle-free graphs
+  - graph theory
