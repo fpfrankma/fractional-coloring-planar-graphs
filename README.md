@@ -10,7 +10,7 @@ Read the [manuscript PDF](manuscript.pdf) or [LaTeX source](manuscript.tex). To 
 
 The depth-two graph has 218 vertices and 411 edges. Its integer weights total 285, and its maximum independent weight is 88. A rational palette of total measure 285/88 gives the matching upper certificate for this graph. Together these certify the finite value 285/88, above the 16/5 lower bound supplied by Bielak's 1999 example. The arbitrary-depth theorem in the manuscript concerns the lower bound.
 
-The data and checkers are in [verification/depth-two](verification/depth-two). From the repository root, set the working directory and run the following commands using CPython 3.14 on Windows. The scripts use the Python standard library and a Windows Job Object to set idle priority, affinity to CPU 0, a 512 MiB memory cap and a 40-second user CPU cap per process. Run with assertions enabled.
+The data and checkers are in [verification/depth-two](verification/depth-two). From the repository root, set the working directory and run the following commands using CPython 3.14. The release was checked on Windows; the checkers also run on Linux and other POSIX systems. The scripts use only the Python standard library. `limits.py` caps each process at idle priority, one CPU, 512 MiB of memory and 40 seconds of CPU time: on Windows through a Job Object (CPU 0, user time), elsewhere through the POSIX equivalents the system supports. Run with assertions enabled.
 
 ```text
 cd verification/depth-two
