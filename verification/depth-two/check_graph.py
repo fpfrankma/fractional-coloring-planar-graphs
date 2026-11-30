@@ -230,8 +230,11 @@ def main(fn):
     bl = blocks(adjacency(Vx, Ex)); sizes = sorted((len({w for e in c for w in e}) for c in bl), reverse=True)
     print(f"  blocks of G-x: {len(bl)}; vertex counts, largest first: {sizes[:6]} ...")
     print("  ALL STRUCTURAL CHECKS PASS" if ok else "  STRUCTURAL CHECK FAILURE")
+    return ok
 
 
 if __name__ == "__main__":
-    for fn in sys.argv[1:]:
-        main(fn)
+    if len(sys.argv) < 2:
+        sys.exit("usage: python check_graph.py GRAPH.json [...]")
+    results = [main(fn) for fn in sys.argv[1:]]  # every graph is checked; any failure exits 1
+    sys.exit(0 if all(results) else 1)

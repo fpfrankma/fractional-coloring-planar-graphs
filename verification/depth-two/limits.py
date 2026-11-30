@@ -27,8 +27,11 @@ if os.name == "nt":
     e.Basic.Affinity = 1
     e.Basic.PriorityClass = 0x40                       # IDLE_PRIORITY_CLASS
     e.ProcessMemoryLimit = 512 * 1024 * 1024
-    assert k32.SetInformationJobObject(job, 9, ctypes.byref(e), ctypes.sizeof(e)), ctypes.get_last_error()
-    assert k32.AssignProcessToJobObject(job, k32.GetCurrentProcess()), ctypes.get_last_error()
+    # Explicit checks, not assert: under `python -O` an assert (and the call inside it) would be skipped.
+    if not k32.SetInformationJobObject(job, 9, ctypes.byref(e), ctypes.sizeof(e)):
+        raise ctypes.WinError(ctypes.get_last_error())
+    if not k32.AssignProcessToJobObject(job, k32.GetCurrentProcess()):
+        raise ctypes.WinError(ctypes.get_last_error())
     LABEL = f"idle/CPU0/512MiB/{CPU_SECONDS}s cap"
 else:
     import resource

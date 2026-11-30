@@ -1,6 +1,7 @@
 """Second, structure-blind implementation: exact maximum-weight independent set of a flat weighted graph by
 max-plus bucket elimination (greedy min-degree order), with traceback to an attaining independent set.
 Knows nothing about the recursion; reads only vertices/edges/weights from the JSON.
+Exits 0 only when the traceback is an independent set attaining the computed maximum.
 Usage: python mwis_flat.py B2.json [out_attaining_set.json]"""
 import limits  # noqa
 import json, sys
@@ -46,5 +47,9 @@ if __name__ == "__main__":
     indep = all(not (u in I and v in I) for u, v in E)
     print(f"B_{g['j']}: total weight {sum(W.values())}, max independent weight {opt} (elimination width {width})")
     print(f"  traceback set: size {len(I)}, independent={indep}, weight={sum(W[v] for v in I)}, contains x={g['x'] in I}")
-    if len(sys.argv) > 2:
+    ok = indep and sum(W[v] for v in I) == opt  # the traceback must be an independent set attaining the maximum
+    if not ok:
+        print("  TRACEBACK INVALID: not an independent set of the maximum weight")
+    if len(sys.argv) > 2 and ok:
         json.dump(sorted(I), open(sys.argv[2], "w"))
+    sys.exit(0 if ok else 1)
