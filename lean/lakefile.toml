@@ -1,0 +1,20 @@
+name = "FractionalPlanar"
+version = "0.2.0"
+keywords = ["math"]
+defaultTargets = ["FractionalPlanar"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc1"
+
+[[lean_lib]]
+name = "FractionalPlanar"
+# The archived project uses ordinary imports. Avoid repeating Mathlib module-header warnings.
+allowNonModules = true

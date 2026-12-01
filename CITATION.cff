@@ -2,9 +2,16 @@ cff-version: 1.2.0
 message: "If you cite this preliminary research release, cite its exact version."
 title: "Fractional chromatic lower bounds for planar graphs without four-cycles"
 type: software
-version: "0.1.0"
+version: "0.2.0"
 authors:
-  - given-names: "Frank"
+  - family-names: "Martin"
+    given-names: "F. L."
+abstract: >-
+  Lean formalization of C4 (exact values at all depths) and C5
+  (all-depth lower bounds and the exact depth-two example), along with the
+  original manuscript (byline Frank) and finite certificates. Lean uses
+  planar arc and straight-line outerplane encodings. The link to standard
+  planarity and outerplanarity is unproved in the formalization.
 keywords:
   - fractional coloring
   - planar graphs
