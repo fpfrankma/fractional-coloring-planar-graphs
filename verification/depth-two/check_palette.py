@@ -49,4 +49,6 @@ print(f"B_{g['j']}: r = {r}; {len(col)} vertices; {natoms} weighted colour class
 print(f"  equivalent integer form: {r * Q}:{Q} colouring (lcm of class weights' denominators = {Q})")
 if not ok:
     fail(f"dependent classes {bad[:5]}" if bad else "a vertex's measure isn't 1" if not measure_ok else "weights don't sum to r")
+if "--expect" in sys.argv and r != Fr(sys.argv[sys.argv.index("--expect") + 1]):
+    fail(f"the total measure is {r}, not the published {sys.argv[-1]}")
 print("  PALETTE VALID => chi_f <=", r)

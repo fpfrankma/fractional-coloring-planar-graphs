@@ -48,14 +48,14 @@ The data and checkers are in [verification/depth-two](verification/depth-two). F
 ```text
 cd verification/depth-two
 python check_graph.py B2.json
-python mwis_flat.py B2.json
+python mwis_flat.py B2.json --expect 285 88
 python check_attaining.py
-python check_palette.py B2.json col_B2.json
+python check_palette.py B2.json col_B2.json --expect 285/88
 python negative_tests.py
 ```
 
 - `B2.json` holds the graph, terminals and integer vertex weighting. The structural checker should print `ALL STRUCTURAL CHECKS PASS`, including planarity, the outerplanar deletion and two tests for four-cycles.
-- The flat weight checker should print total weight 285 and maximum independent weight 88. It computes the cap by exact bucket elimination.
+- The flat weight checker should print total weight 285 and maximum independent weight 88. It computes the cap by exact bucket elimination, and with `--expect 285 88` it fails on any other numbers.
 - `attaining_B2.json` holds a 72-vertex independent set. Its checker should print subset and independence checks as `True` and weight 88.
 - `col_B2.json` holds exact rational interval unions. The palette checker should report 105 weighted independent classes, unit measure per vertex, and `PALETTE VALID` with total measure 285/88. Inspect the printed verdicts when replaying.
 

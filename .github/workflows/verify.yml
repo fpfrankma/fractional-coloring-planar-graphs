@@ -32,16 +32,16 @@ jobs:
       - name: Replay exact certificates
         run: |
           python check_graph.py B2.json
-          python mwis_flat.py B2.json
+          python mwis_flat.py B2.json --expect 285 88
           python check_attaining.py
-          python check_palette.py B2.json col_B2.json
+          python check_palette.py B2.json col_B2.json --expect 285/88
           python negative_tests.py
       - name: Replay with Python assertions disabled
         run: |
           python -O check_graph.py B2.json
-          python -O mwis_flat.py B2.json
+          python -O mwis_flat.py B2.json --expect 285 88
           python -O check_attaining.py
-          python -O check_palette.py B2.json col_B2.json
+          python -O check_palette.py B2.json col_B2.json --expect 285/88
           python -O negative_tests.py
 
   lean:
