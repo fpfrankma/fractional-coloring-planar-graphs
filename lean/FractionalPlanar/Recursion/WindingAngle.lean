@@ -151,7 +151,8 @@ theorem exp_windAngle {p : ℝ × ℝ} : ∀ (L : List (ℝ × ℝ)) (x z : ℝ 
 
 /-- The point over the midpoint of the segment from `x` to `y`, offset by `t`
 times the vector `y - x` turned by a quarter turn. So `t` is the signed height in
-units of the segment length: the signed Euclidean height is `t * ‖y - x‖`. -/
+units of the segment length: the signed Euclidean height is `t * ‖toC y - toC x‖`
+(the norm of `ℝ × ℝ` itself is the maximum norm). -/
 noncomputable def sidePoint (x y : ℝ × ℝ) (t : ℝ) : ℝ × ℝ :=
   toC.symm ((toC x + toC y) / 2 + t * Complex.I * (toC y - toC x))
 

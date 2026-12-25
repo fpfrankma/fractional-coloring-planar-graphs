@@ -4,8 +4,9 @@
  - planarity of G, of (G - x) + apex (= outerplanarity of G - x), of G + xa (= x,a cofacial in some embedding)
    via an own Demoucron-Malgrange-Pertuiset embedder per block; every embedding is then re-validated as a
    certificate (each edge on exactly two face sides, single-cycle vertex rotations, V - E + F = 2 per block)
- - dist(x, a)
-Usage: python check_graph.py B2.json [...]"""
+ - connected, dist(x, a) >= 3
+ - with --expect: the number of vertices and of edges
+Usage: python check_graph.py B2.json [...] [--expect 218 411]"""
 import limits  # noqa
 import json, sys
 from collections import defaultdict, deque
@@ -205,19 +206,28 @@ def planar(V, E):
     return True, f"{nb} blocks, every block embedding certified"
 
 
-def main(fn):
+APEX = "~APEX"  # the name of the added vertex; a graph that uses it itself is refused
+
+
+def main(fn, expect=None):
     g = json.load(open(fn)); V, E, x, a = g["vertices"], [tuple(e) for e in g["edges"]], g["x"], g["a"]
     ok = True
     loops = [e for e in E if e[0] == e[1]]; dup = len(E) - len({frozenset(e) for e in E})
     print(f"B_{g['j']}: |V|={len(V)} |E|={len(E)} loops={len(loops)} duplicate edges={dup}")
     ok &= not loops and not dup
+    names = set(V)
+    if len(names) != len(V) or APEX in names or not {x, a} <= names or not {w for e in E for w in e} <= names:
+        print(f"  VERTEX LIST INVALID: a name twice, the reserved name {APEX}, or x, a or the end of an edge missing")
+        return False
+    if expect and (len(V), len(E)) != expect:
+        print(f"  NOT THE PUBLISHED SIZE: expected {expect[0]} vertices and {expect[1]} edges"); ok = False
     A = adjacency(V, E)
     r1, r2 = c4_common_nbrs(V, A), c4_edge_scan(A)
     print(f"  C4 witness (common-neighbour pairs): {r1};  C4 witness (edge scan): {r2}")
     ok &= r1 is None and r2 is None
     p = planar(V, E); print("  G planar:", p); ok &= p[0]
     Vx = [v for v in V if v != x]; Ex = [e for e in E if x not in e]
-    p = planar(Vx + ["~APEX"], Ex + [("~APEX", v) for v in Vx])
+    p = planar(Vx + [APEX], Ex + [(APEX, v) for v in Vx])
     print("  (G-x)+apex planar  => G-x outerplanar:", p); ok &= p[0]
     p = planar(V, E + [(x, a)]); print("  G+xa planar  => x,a cofacial in a plane embedding:", p); ok &= p[0]
     dist = {x: 0}; dq = deque([x])
@@ -226,7 +236,7 @@ def main(fn):
         for w in A[u]:
             if w not in dist:
                 dist[w] = dist[u] + 1; dq.append(w)
-    print(f"  connected={len(dist) == len(V)} dist(x,a)={dist.get(a)}"); ok &= dist.get(a, 0) >= 3
+    print(f"  connected={len(dist) == len(V)} dist(x,a)={dist.get(a)}"); ok &= len(dist) == len(V) and dist.get(a, 0) >= 3
     bl = blocks(adjacency(Vx, Ex)); sizes = sorted((len({w for e in c for w in e}) for c in bl), reverse=True)
     print(f"  blocks of G-x: {len(bl)}; vertex counts, largest first: {sizes[:6]} ...")
     print("  ALL STRUCTURAL CHECKS PASS" if ok else "  STRUCTURAL CHECK FAILURE")
@@ -234,7 +244,12 @@ def main(fn):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        sys.exit("usage: python check_graph.py GRAPH.json [...]")
-    results = [main(fn) for fn in sys.argv[1:]]  # every graph is checked; any failure exits 1
+    args = sys.argv[1:]; expect = None
+    if "--expect" in args:
+        i = args.index("--expect"); expect = tuple(int(n) for n in args[i + 1:i + 3]); del args[i:i + 3]
+        if len(expect) != 2:
+            sys.exit("--expect needs two numbers: the vertices and the edges")
+    if not args:
+        sys.exit("usage: python check_graph.py GRAPH.json [...] [--expect VERTICES EDGES]")
+    results = [main(fn, expect) for fn in args]  # every graph is checked; any failure exits 1
     sys.exit(0 if all(results) else 1)

@@ -43,18 +43,19 @@ lake env lean CheckAxioms.lean
 
 The depth-two graph has 218 vertices and 411 edges. Its integer weights total 285, and its maximum independent weight is 88. A rational palette of total measure 285/88 gives the matching upper certificate for this graph. Together these certify the finite value 285/88, above the 16/5 lower bound supplied by Bielak's 1999 example. The included v0.1.0 manuscript proves the arbitrary-depth lower bound. The Lean development proves the exact fractional chromatic number at every depth.
 
-The data and checkers are in [verification/depth-two](verification/depth-two). From the repository root, set the working directory and run the following commands using CPython 3.14. The finite checks have been replayed on Windows. The GitHub Actions matrix is configured for Windows, macOS and Linux. The scripts use only the Python standard library. `limits.py` caps each process at idle priority, one CPU, 512 MiB of memory and 40 seconds of CPU time: on Windows through a Job Object (CPU 0, user time), elsewhere through the POSIX equivalents the system supports. Each checker exits 0 only when its check passes, with or without `python -O`; `python negative_tests.py` confirms that each one fails on altered inputs.
+The data and checkers are in [verification/depth-two](verification/depth-two). From the repository root, set the working directory and run the following commands using CPython 3.14. The finite checks have been replayed on Windows. The GitHub Actions matrix is configured for Windows, macOS and Linux. The scripts use only the Python standard library. `limits.py` caps each checker process at idle priority, one CPU, 512 MiB of memory and 40 seconds of CPU time: on Windows through a Job Object (CPU 0, user time), elsewhere through the POSIX equivalents the system supports. Each checker exits 0 only when its check passes, with or without `python -O`; `python negative_tests.py` confirms that each one fails on altered inputs, for the reason the alteration should give.
 
 ```text
 cd verification/depth-two
-python check_graph.py B2.json
+python check_graph.py B2.json --expect 218 411
+python check_same_graph.py
 python mwis_flat.py B2.json --expect 285 88
 python check_attaining.py
 python check_palette.py B2.json col_B2.json --expect 285/88
 python negative_tests.py
 ```
 
-- `B2.json` holds the graph, terminals and integer vertex weighting. The structural checker should print `ALL STRUCTURAL CHECKS PASS`, including planarity, the outerplanar deletion and two tests for four-cycles.
+- `B2.json` holds the graph, terminals and integer vertex weighting. The structural checker should print `ALL STRUCTURAL CHECKS PASS`, including planarity, the outerplanar deletion and two tests for four-cycles. `check_same_graph.py` compares the file with the copy of the graph in the Lean development.
 - The flat weight checker should print total weight 285 and maximum independent weight 88. It computes the cap by exact bucket elimination, and with `--expect 285 88` it fails on any other numbers.
 - `attaining_B2.json` holds a 72-vertex independent set. Its checker should print subset and independence checks as `True` and weight 88.
 - `col_B2.json` holds exact rational interval unions. The palette checker should report 105 weighted independent classes, unit measure per vertex, and `PALETTE VALID` with total measure 285/88. Inspect the printed verdicts when replaying.

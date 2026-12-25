@@ -12,7 +12,7 @@ jobs:
   finite-replay:
     name: Finite replay (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 5
+    timeout-minutes: 10
     strategy:
       fail-fast: false
       matrix:
@@ -31,18 +31,19 @@ jobs:
           python-version: "3.14"
       - name: Replay exact certificates
         run: |
-          python check_graph.py B2.json
+          python check_graph.py B2.json --expect 218 411
+          python check_same_graph.py
           python mwis_flat.py B2.json --expect 285 88
           python check_attaining.py
           python check_palette.py B2.json col_B2.json --expect 285/88
-          python negative_tests.py
+          python negative_tests.py  # every case with and without python -O
       - name: Replay with Python assertions disabled
         run: |
-          python -O check_graph.py B2.json
+          python -O check_graph.py B2.json --expect 218 411
+          python -O check_same_graph.py
           python -O mwis_flat.py B2.json --expect 285 88
           python -O check_attaining.py
           python -O check_palette.py B2.json col_B2.json --expect 285/88
-          python -O negative_tests.py
 
   lean:
     name: Pinned Lean build (Linux)
@@ -69,8 +70,4 @@ jobs:
       - name: Print theorem axioms
         run: |
           lake env lean CheckAxioms.lean | tee "$RUNNER_TEMP/axioms.txt"
-          grep -F "'FractionalPlanar.Recursion.claim_C4'" "$RUNNER_TEMP/axioms.txt"
-          grep -F "'FractionalPlanar.Recursion.claim_C5'" "$RUNNER_TEMP/axioms.txt"
-          if grep -F 'sorryAx' "$RUNNER_TEMP/axioms.txt"; then
-            exit 1
-          fi
+          python3 ../verification/check_axioms.py "$RUNNER_TEMP/axioms.txt"

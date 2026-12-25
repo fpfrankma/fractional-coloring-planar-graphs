@@ -39,7 +39,10 @@ def oneRotation (rotation : List Edge) : Bool :=
 /-- A finite connected nontrivial sphere embedding certificate. Faces partition the
 oriented darts, each vertex link is a single cycle, and Euler characteristic is two.
 This is the oriented cellular-map criterion for a connected graph to embed in the
-sphere. The equivalence with topological planarity is not proved here. -/
+sphere, for a vertex list without repetitions. The predicate does not ask for
+that: a repeated vertex would raise the count in Euler's formula. Every list it
+is used with here is a range or an injective image of one. The equivalence with
+topological planarity is not proved here. -/
 def sphereEmbedding (vertices : List Nat) (edges : List Edge)
     (order : List Edge) (faces : List (List Nat)) : Prop :=
   (order.map Prod.fst).Perm vertices ∧

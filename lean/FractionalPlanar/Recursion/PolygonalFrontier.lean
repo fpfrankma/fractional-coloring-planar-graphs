@@ -17,8 +17,8 @@ the same theorem with the three pieces of data in the conclusion.
   cyclic successor in the counterclockwise order of those ports.
 * `IsPerimeterMarking`: each mark sits on a square perimeter off the drawing, in
   the gap immediately after the port of the reversed arriving dart; marks along
-  a successor orbit lie in one complementary component; and every point of the
-  drawing has a local side cover attached to the marks.
+  a successor orbit lie in one complementary component; and every point of an
+  edge has a local side cover attached to the marks.
 
 The squares are closed balls of the sup metric on `ℝ × ℝ`. These predicates
 describe the drawing constructed here. Nothing is proved about how they relate
@@ -228,7 +228,7 @@ theorem HasPlanarArcDrawing.exact_polygonal_frontier {V : Type} [Finite V] {G : 
     have : (L e).length - 1 = ((L e).length - 2) + 1 := by omega
     rw [this]
     exact chainSeg_subset_chainSet (L e) (by omega) (right_mem_segment ℝ _ _)
-  -- the local side cover at every point of the drawing
+  -- the local side cover at every point of an edge
   have cover : ∀ y, (∃ e, y ∈ range (D''.edge e)) → LocalSideCover D'' outMark y := by
     rintro y ⟨e, hy⟩
     have hy' := hy
